@@ -2,7 +2,7 @@ Welcome to the Grafana-Zabbix wiki!
 ---
 
 ### Table of contents
-1. [[About Grafana-Zabbix|About]]
+1. [[Overview]]
 5. [[Installation]]
   * [[Grafana 1.9.x|Installation#grafana-19x]]
   * [[Grafana 2.x.x|Installation#grafana-20x]]
