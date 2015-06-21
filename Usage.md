@@ -17,9 +17,18 @@ To select multiple items from one query set Items to All:
 
 ![query_editor_2](https://cloud.githubusercontent.com/assets/4932851/8271773/1468de10-1831-11e5-93a2-bc6990ad452a.gif)
 
+#### Filters
 Use item filter to specify regex for items selection:
 
 ![query_editor_3](https://cloud.githubusercontent.com/assets/4932851/8271774/6b862482-1831-11e5-9e7d-befd3075a5ee.gif)
+
+You can also use regex for hosts filtering when `All` hosts selected.
+
+#### Scale
+Use `Scale` field to specify custom multiplier for metric values:
+
+![query_editor_4](https://cloud.githubusercontent.com/assets/4932851/8271834/8328a0c6-1834-11e5-96be-cde3a408998c.gif)
+
 
 ## Templated queries
 
