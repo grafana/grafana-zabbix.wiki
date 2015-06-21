@@ -1,6 +1,8 @@
 # User’s Guide
 
 - [**Query editor**](#query-editor)
+ - [Filters](#filters)
+ - [Scale](#scale)
 - [**Templated queries**]()
 - [**Annotations**]()
 
