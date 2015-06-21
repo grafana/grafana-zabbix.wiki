@@ -9,7 +9,7 @@
 ## Query editor
 Grafana-Zabbix plugin provide query editor with standard zabbix host groups, host, applications and items selection and additional host and item filters. This allows to select multiple graphs in one query. Let's look at query editor in detail:
 
-[![Query editor](https://cloud.githubusercontent.com/assets/4932851/8271461/daa538cc-1821-11e5-81f9-518efc075ce6.png)](https://cloud.githubusercontent.com/assets/4932851/8271461/daa538cc-1821-11e5-81f9-518efc075ce6.png)
+![Query editor](https://cloud.githubusercontent.com/assets/4932851/8271461/daa538cc-1821-11e5-81f9-518efc075ce6.png)]
 
 Group, Host, Application and Item fields allows to select appropriate zabbix objects from dropdown menu. In the simplest case just select needed item:
 
@@ -22,14 +22,14 @@ To select multiple items from one query set Items to All:
 #### Filters
 Use item filter to specify regex for items selection:
 
-![query_editor_3](https://cloud.githubusercontent.com/assets/4932851/8271774/6b862482-1831-11e5-9e7d-befd3075a5ee.gif)
+[![query_editor_3](https://cloud.githubusercontent.com/assets/4932851/8271774/6b862482-1831-11e5-9e7d-befd3075a5ee.gif)](https://cloud.githubusercontent.com/assets/4932851/8271774/6b862482-1831-11e5-9e7d-befd3075a5ee.gif)
 
 You can also use regex for hosts filtering when `All` hosts selected.
 
 #### Scale
 Use `Scale` field to specify custom multiplier for metric values:
 
-![query_editor_4](https://cloud.githubusercontent.com/assets/4932851/8271834/8328a0c6-1834-11e5-96be-cde3a408998c.gif)
+[![query_editor_4](https://cloud.githubusercontent.com/assets/4932851/8271834/8328a0c6-1834-11e5-96be-cde3a408998c.gif)](https://cloud.githubusercontent.com/assets/4932851/8271834/8328a0c6-1834-11e5-96be-cde3a408998c.gif)
 
 
 ## Templated queries
