@@ -43,9 +43,17 @@ Templates allows you to create generic dashboards that can quickly be changed to
 
 `Variable values query` field needed for specifying zabbix objects request in following format:  
 `Group.Host.Application.Item`  
-Depending on the number of fields, query will return Groups, Hosts, Applications or Items. Wildcards are enabled. Examples:  
+Depending on the number of fields, query will return Groups, Hosts, Applications or Items. Wildcards are supported. Examples:  
 `*` returns all groups  
-`Servers.*` returns all hosts in group Servers
+`*.*` returns all hosts (from all groups)  
+`Servers.*` returns all hosts in group *Servers*   
+`Servers.*.*` returns all applications in group *Servers*  
+`Servers.*.*.*` returns all items from hosts in group *Servers*  
+`Servers.*.*.CPU*` returns all items from hosts in group *Servers* which names start from *CPU*  
+`*.*.*.CPU*` returns all items from all hosts which names start from *CPU*
+
+See this feature in action:
+![templates_2](https://cloud.githubusercontent.com/assets/4932851/8273152/ebf0eee0-1868-11e5-8fdb-dd296c2dffc1.gif)
 
 
 
