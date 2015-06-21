@@ -14,11 +14,11 @@ Grafana-Zabbix plugin provide query editor with standard zabbix host groups, hos
 
 Group, Host, Application and Item fields allows to select appropriate zabbix objects from dropdown menu. In the simplest case just select needed item:
 
-![Query editor 1](https://cloud.githubusercontent.com/assets/4932851/8271740/686ecd96-182f-11e5-96dc-99e685dd8098.gif)
+[![Query editor 1](https://cloud.githubusercontent.com/assets/4932851/8271740/686ecd96-182f-11e5-96dc-99e685dd8098.gif)](https://cloud.githubusercontent.com/assets/4932851/8271740/686ecd96-182f-11e5-96dc-99e685dd8098.gif)
 
 To select multiple items from one query set Items to All:
 
-![query_editor_2](https://cloud.githubusercontent.com/assets/4932851/8271773/1468de10-1831-11e5-93a2-bc6990ad452a.gif)
+[![query_editor_2](https://cloud.githubusercontent.com/assets/4932851/8271773/1468de10-1831-11e5-93a2-bc6990ad452a.gif)](https://cloud.githubusercontent.com/assets/4932851/8271773/1468de10-1831-11e5-93a2-bc6990ad452a.gif)
 
 #### Filters
 Use item filter to specify regex for items selection:
@@ -53,7 +53,7 @@ Depending on the number of fields, query will return Groups, Hosts, Applications
 `*.*.*.CPU*` returns all items from all hosts which names start from *CPU*
 
 See this feature in action:
-![templates_2](https://cloud.githubusercontent.com/assets/4932851/8273152/ebf0eee0-1868-11e5-8fdb-dd296c2dffc1.gif)
+[![templates_2](https://cloud.githubusercontent.com/assets/4932851/8273152/ebf0eee0-1868-11e5-8fdb-dd296c2dffc1.gif)](https://cloud.githubusercontent.com/assets/4932851/8273152/ebf0eee0-1868-11e5-8fdb-dd296c2dffc1.gif)
 
 
 
