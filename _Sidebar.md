@@ -5,7 +5,7 @@
   * [[Grafana 2.x.x|Installation#grafana-20x]]
   * [[Note for Zabbix 2.2 or less|Installation#note-for-zabbix-22-or-less]]
   * [[Note about browser cache|Installation#note-about-browser-cache]]
-3. [[Usage]]
+3. [[User’s Guide|Usage]]
   * Query editor
   * Annotations
   * Templating
