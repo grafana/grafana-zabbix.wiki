@@ -33,6 +33,9 @@ Use `Scale` field to specify custom multiplier for metric values:
 [![query_editor_4](https://cloud.githubusercontent.com/assets/4932851/8271834/8328a0c6-1834-11e5-96be-cde3a408998c.gif)](https://cloud.githubusercontent.com/assets/4932851/8271834/8328a0c6-1834-11e5-96be-cde3a408998c.gif)
 
 
+[![query_editor_5](https://cloud.githubusercontent.com/assets/4932851/8273216/997fa662-186b-11e5-8507-91f2616edee7.gif)](https://cloud.githubusercontent.com/assets/4932851/8273216/997fa662-186b-11e5-8507-91f2616edee7.gif)
+
+
 ## Templated queries
 Templates allows you to create generic dashboards that can quickly be changed to show stats for a specific group, server, application or item. See templates in action:
 
