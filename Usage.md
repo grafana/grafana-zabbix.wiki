@@ -3,7 +3,8 @@
 - [**Query editor**](#query-editor)
  - [Filters](#filters)
  - [Scale](#scale)
-- [**Templated queries**]()
+- [**Templated queries**](#templated-queries)
+ - [Templated variable editor](#templated-variable-editor)
 - [**Annotations**]()
 
 ## Query editor
@@ -36,6 +37,8 @@ Use `Scale` field to specify custom multiplier for metric values:
 Templates allows you to create generic dashboards that can quickly be changed to show stats for a specific group, server, application or item. See templates in action:
 
 ![templates_1](https://cloud.githubusercontent.com/assets/4932851/8271903/0a8438fc-1838-11e5-80ae-b94aced64337.gif)
+
+#### Templated variable editor
 
 
 ## Annotations
