@@ -39,6 +39,14 @@ Templates allows you to create generic dashboards that can quickly be changed to
 ![templates_1](https://cloud.githubusercontent.com/assets/4932851/8271903/0a8438fc-1838-11e5-80ae-b94aced64337.gif)
 
 #### Templated variable editor
+![templates_editor](https://cloud.githubusercontent.com/assets/4932851/8271931/83aac1fa-1839-11e5-8ff6-77105118ff80.png)
+
+`Variable values query` field needed for specifying zabbix objects request in following format:  
+`Group.Host.Application.Item`  
+Depending on the number of fields, query will return Groups, Hosts, Applications or Items. Wildcards are enabled. Examples:  
+`*` returns all groups  
+`Servers.*` returns all hosts in group Servers
+
 
 
 ## Annotations
