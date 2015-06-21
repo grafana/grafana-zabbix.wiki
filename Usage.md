@@ -1,8 +1,8 @@
 # User’s Guide
 
-* Query editor
-* Templated queries
-* Annotations
+- [**Query editor**](#query-editor)
+- [**Templated queries**]()
+- [**Annotations**]()
 
 ## Query editor
 Grafana-Zabbix plugin provide query editor with standard zabbix host groups, host, applications and items selection and additional host and item filters. This allows to select multiple graphs in one query. Let's look at query editor in detail:
