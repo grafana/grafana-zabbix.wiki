@@ -61,3 +61,10 @@ See this feature in action:
 
 
 ## Annotations
+Annotations allows to display Zabbix triggers events on graphs:
+
+![Annotations](https://cloud.githubusercontent.com/assets/4932851/8288626/123c53de-1920-11e5-88c7-e5f554149413.png)
+
+To add annotations open editor and specify Zabbix trigger name (wildcards supported):
+
+[![annotations_1](https://cloud.githubusercontent.com/assets/4932851/8288883/9ec5b240-1921-11e5-9e0f-04d075b885e9.gif)](https://cloud.githubusercontent.com/assets/4932851/8288883/9ec5b240-1921-11e5-9e0f-04d075b885e9.gif)
