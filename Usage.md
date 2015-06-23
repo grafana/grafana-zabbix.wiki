@@ -5,6 +5,7 @@
  - [Scale](#scale)
 - [Templates](#templates)
  - [Templated variable editor](#templated-variable-editor)
+ - [Creating templated dashboard](#creating-templated-dashboard)
 - [Annotations](#annotations)
 
 ## Query editor
