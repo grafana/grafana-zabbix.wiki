@@ -10,5 +10,6 @@
     - [[Scale|Usage#scale]]
   - [[Templates|Usage#templates]]
     - [[Templated variable editor|Usage#templated-variable-editor]]
+    - [[|Usage#creating-templated-dashboard]]
   - [[Annotations|Usage#annotations]]
 4. [[Troubleshooting]]
