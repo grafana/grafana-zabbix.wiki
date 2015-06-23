@@ -8,7 +8,7 @@
   - [[Query editor|Usage#query-editor]]
     - [[Filters|Usage#filters]]
     - [[Scale|Usage#scale]]
-  - [[Templated queries|Usage#templated-queries]]
+  - [[Templates|Usage#templates]]
     - [[Templated variable editor|Usage#templated-variable-editor]]
   - [[Annotations|Usage#annotations]]
 4. [[Troubleshooting]]
