@@ -40,7 +40,7 @@ Use `Scale` field to specify custom multiplier for metric values:
 ## Templates
 Templates allows you to create generic dashboards that can quickly be changed to show stats for a specific group, server, application or item. See templates in action:
 
-![templates_1](https://cloud.githubusercontent.com/assets/4932851/8271903/0a8438fc-1838-11e5-80ae-b94aced64337.gif)
+[![templated_dashboard](https://cloud.githubusercontent.com/assets/4932851/8312492/7f286c38-19e5-11e5-8c19-1b9e97292b06.gif)](https://cloud.githubusercontent.com/assets/4932851/8312492/7f286c38-19e5-11e5-8c19-1b9e97292b06.gif)
 
 ### Templated variable editor
 ![templates_editor](https://cloud.githubusercontent.com/assets/4932851/8271931/83aac1fa-1839-11e5-8ff6-77105118ff80.png)
