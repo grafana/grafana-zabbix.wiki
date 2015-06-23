@@ -57,7 +57,7 @@ Download source code from master branch and put `zabbix` directory into `<your g
   * **Important!** Change `Access` to `direct`!
     ![2015-05-18 12-46-03 grafana - zabbix org - mozilla firefox](https://cloud.githubusercontent.com/assets/4932851/7678429/b42a9cda-fd5c-11e4-84a3-07aa765769d3.png)
 
-#### Trends support
+### Trends support
 If you use patch for trends support ([ZBXNEXT-1193](https://support.zabbix.com/browse/ZBXNEXT-1193)), you don't need to do anything - trends support is enabled by default in `plugin.json` file:
 
 ```
