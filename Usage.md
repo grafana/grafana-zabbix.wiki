@@ -3,7 +3,7 @@
 - [Query editor](#query-editor)
  - [Filters](#filters)
  - [Scale](#scale)
-- [Templated queries](#templated-queries)
+- [Templates](#templates)
  - [Templated variable editor](#templated-variable-editor)
 - [Annotations](#annotations)
 
@@ -20,14 +20,14 @@ To select multiple items from one query set Items to All:
 
 [![query_editor_2](https://cloud.githubusercontent.com/assets/4932851/8271773/1468de10-1831-11e5-93a2-bc6990ad452a.gif)](https://cloud.githubusercontent.com/assets/4932851/8271773/1468de10-1831-11e5-93a2-bc6990ad452a.gif)
 
-#### Filters
+### Filters
 Use item filter to specify regex for items selection:
 
 [![query_editor_3](https://cloud.githubusercontent.com/assets/4932851/8271774/6b862482-1831-11e5-9e7d-befd3075a5ee.gif)](https://cloud.githubusercontent.com/assets/4932851/8271774/6b862482-1831-11e5-9e7d-befd3075a5ee.gif)
 
 You can also use regex for hosts filtering when `All` hosts selected.
 
-#### Scale
+### Scale
 Use `Scale` field to specify custom multiplier for metric values:
 
 [![query_editor_4](https://cloud.githubusercontent.com/assets/4932851/8271834/8328a0c6-1834-11e5-96be-cde3a408998c.gif)](https://cloud.githubusercontent.com/assets/4932851/8271834/8328a0c6-1834-11e5-96be-cde3a408998c.gif)
@@ -36,12 +36,12 @@ Use `Scale` field to specify custom multiplier for metric values:
 [![query_editor_5](https://cloud.githubusercontent.com/assets/4932851/8273216/997fa662-186b-11e5-8507-91f2616edee7.gif)](https://cloud.githubusercontent.com/assets/4932851/8273216/997fa662-186b-11e5-8507-91f2616edee7.gif)
 
 
-## Templated queries
+## Templates
 Templates allows you to create generic dashboards that can quickly be changed to show stats for a specific group, server, application or item. See templates in action:
 
 ![templates_1](https://cloud.githubusercontent.com/assets/4932851/8271903/0a8438fc-1838-11e5-80ae-b94aced64337.gif)
 
-#### Templated variable editor
+### Templated variable editor
 ![templates_editor](https://cloud.githubusercontent.com/assets/4932851/8271931/83aac1fa-1839-11e5-8ff6-77105118ff80.png)
 
 `Variable values query` field needed for specifying zabbix objects request in following format:  
@@ -56,9 +56,31 @@ Depending on the number of fields, query will return Groups, Hosts, Applications
 `*.*.*.CPU*` returns all items from all hosts which names start from *CPU*
 
 See this feature in action:
+
 [![templates_2](https://cloud.githubusercontent.com/assets/4932851/8273152/ebf0eee0-1868-11e5-8fdb-dd296c2dffc1.gif)](https://cloud.githubusercontent.com/assets/4932851/8273152/ebf0eee0-1868-11e5-8fdb-dd296c2dffc1.gif)
 
+### Creating templated dashboard
+Open dashboard settings and select `Templating`
 
+![Templated dashboard](https://cloud.githubusercontent.com/assets/4932851/8314063/b4c3f7b8-19ef-11e5-8c28-b539df868111.png)
+
+Add new variable, for example, `group`. Specify templated variable query (set `*` to request all groups). Select `All option` for adding `All` entry to list of variable values.
+
+![Templated dashboard](https://cloud.githubusercontent.com/assets/4932851/8314164/58a0186c-19f0-11e5-96b6-ba9d8d5a6992.png)
+
+Then add variable `host`. You can use previously added variables in request - this is very powerful feature of Grafana templates. Set query as `$group.*`. In this case when you change `$group` variable at dashboard `$host` will return only hosts belongs to selected group.
+
+![Templated dashboard](https://cloud.githubusercontent.com/assets/4932851/8314146/402f0c34-19f0-11e5-93d5-8473b103cdb9.png)
+
+![Templated dashboard](https://cloud.githubusercontent.com/assets/4932851/8314447/4431f61e-19f2-11e5-9f2e-8bc9e652d67d.png)
+
+Then add graph to dashboard and select `$group` and `$host` as Group and Host accordingly.
+
+![Templated dashboard](https://cloud.githubusercontent.com/assets/4932851/8314598/1db21766-19f3-11e5-92bb-bc5f20978b3c.png)
+
+Change `$host` or `$group` and see result!
+
+![Templated dashboard](https://cloud.githubusercontent.com/assets/4932851/8314676/ad83de1a-19f3-11e5-8c24-f6127c65635d.png)
 
 ## Annotations
 Annotations allows to display Zabbix triggers events on graphs:
