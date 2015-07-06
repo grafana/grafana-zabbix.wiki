@@ -29,6 +29,7 @@ Use item filter to specify regex for items selection:
 
 Also you can use regex for hosts filtering when `All` hosts selected.
 
+#### Variables in filters
 Filters support templated variables as a part of regex. Use this feature for extremely flexible filtering!
 
 Select `custom` variable type and specify values separated by comma.
