@@ -26,7 +26,17 @@ Use item filter to specify regex for items selection:
 
 [![query_editor_3](https://cloud.githubusercontent.com/assets/4932851/8271774/6b862482-1831-11e5-9e7d-befd3075a5ee.gif)](https://cloud.githubusercontent.com/assets/4932851/8271774/6b862482-1831-11e5-9e7d-befd3075a5ee.gif)
 
-You can also use regex for hosts filtering when `All` hosts selected.
+Also you can use regex for hosts filtering when `All` hosts selected.
+
+Filters support templated variables as a part of regex. Use this feature for extremely flexible filtering!  
+Select `custom` variable type and specify values separated by comma.
+
+![templated regex](https://cloud.githubusercontent.com/assets/4932851/8528828/725a77ce-241e-11e5-89eb-a64846f8b1ed.png)
+
+Then use this variable in host or item filter.
+
+![templated_regex](https://cloud.githubusercontent.com/assets/4932851/8529125/b60a48d0-2420-11e5-922f-f1dd3fe06204.gif)
+
 
 ### Scale
 Use `Scale` field to specify custom multiplier for metric values:
