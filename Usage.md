@@ -3,6 +3,7 @@
 - [Query editor](#query-editor)
  - [Filters](#filters)
  - [Scale](#scale)
+ - [Max data points](#max-data-points)
 - [Templates](#templates)
  - [Templated variable editor](#templated-variable-editor)
  - [Creating templated dashboard](#creating-templated-dashboard)
@@ -45,6 +46,13 @@ Use `Scale` field to specify custom multiplier for metric values:
 
 
 [![query_editor_5](https://cloud.githubusercontent.com/assets/4932851/8273216/997fa662-186b-11e5-8507-91f2616edee7.gif)](https://cloud.githubusercontent.com/assets/4932851/8273216/997fa662-186b-11e5-8507-91f2616edee7.gif)
+
+### Max data points
+Grafana-Zabbix plugin uses maxDataPoints parameter to consolidate the real number of values down to this number.
+
+[![max_data_points_1](https://cloud.githubusercontent.com/assets/4932851/8531177/373a832c-242e-11e5-80f4-8c95aa6a667d.gif)](https://cloud.githubusercontent.com/assets/4932851/8531177/373a832c-242e-11e5-80f4-8c95aa6a667d.gif)
+
+[![max_data_points_2](https://cloud.githubusercontent.com/assets/4932851/8531178/373b668e-242e-11e5-947b-9935d9419b67.gif)](https://cloud.githubusercontent.com/assets/4932851/8531178/373b668e-242e-11e5-947b-9935d9419b67.gif)
 
 
 ## Templates
