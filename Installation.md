@@ -25,7 +25,7 @@ Download latest 1.x.x release and unpack into `<your grafana installation>/plugi
     ```
     
 ### Grafana 2.0.x
-Download source code from master branch and put `zabbix` directory into `<your grafana-2 installation>/public/app/plugins/datasource/`.
+Download source code from [last 2.0.x release](https://github.com/alexanderzobnin/grafana-zabbix/releases/tag/v2.0.0) or master branch and put `zabbix` directory into `<your grafana-2 installation>/public/app/plugins/datasource/`.
   * Edit plugin.json (located in `zabbix` directory) and set your `username` and `password`
   
     ```
@@ -52,6 +52,7 @@ Download source code from master branch and put `zabbix` directory into `<your g
     }
 
     ```
+  * **Important!** Check paths in `partials` section and ensure that it correctly set.
   * Restart grafana server.
   * Add zabbix datasource in Grafana's "Data Sources" menu (see [Data Sources docs](http://docs.grafana.org/datasources/graphite/) for more info) and setup your Zabbix API url.
   * **Important!** Change `Access` to `direct`!
