@@ -4,6 +4,7 @@
  - [Filters](#filters)
  - [Scale](#scale)
  - [Max data points](#max-data-points)
+ - [IT services](#it-services)
 - [Templates](#templates)
  - [Templated variable editor](#templated-variable-editor)
  - [Creating templated dashboard](#creating-templated-dashboard)
