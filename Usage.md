@@ -56,6 +56,11 @@ Grafana-Zabbix plugin uses maxDataPoints parameter to consolidate the real numbe
 
 [![max_data_points_2](https://cloud.githubusercontent.com/assets/4932851/8531178/373b668e-242e-11e5-947b-9935d9419b67.gif)](https://cloud.githubusercontent.com/assets/4932851/8531178/373b668e-242e-11e5-947b-9935d9419b67.gif)
 
+### IT services
+Select `IT services` in menu to switch into IT service editor mode:
+
+![2015-07-27 19-17-21 grafana - query editor - google chrome](https://cloud.githubusercontent.com/assets/4932851/8911308/433ff262-3494-11e5-8145-b4eb250d777a.png)
+
 
 ## Templates
 Templates allows you to create generic dashboards that can quickly be changed to show stats for a specific group, server, application or item. Look at templates in action:
