@@ -54,9 +54,11 @@ Download source code from [last 2.0.x release](https://github.com/alexanderzobni
     ```
   * **Important!** Check paths in `partials` section and ensure that it correctly set.
   * Restart grafana server.
-  * Add zabbix datasource in Grafana's "Data Sources" menu (see [Data Sources docs](http://docs.grafana.org/datasources/graphite/) for more info) and setup your Zabbix API url.
+  * Add zabbix datasource in Grafana's "Data Sources" menu (see [Data Sources docs](http://docs.grafana.org/datasources/graphite/) for more info).
+  * Set Zabbix API url (specify full path to `api_jsonrpc.php`, for example `http://www.zabbix.org/zabbix/api_jsonrpc.php`).
   * **Important!** Change `Access` to `direct`!
-    ![2015-05-18 12-46-03 grafana - zabbix org - mozilla firefox](https://cloud.githubusercontent.com/assets/4932851/7678429/b42a9cda-fd5c-11e4-84a3-07aa765769d3.png)
+
+![2015-05-18 12-46-03 grafana - zabbix org - mozilla firefox](https://cloud.githubusercontent.com/assets/4932851/7678429/b42a9cda-fd5c-11e4-84a3-07aa765769d3.png)
 
 ### Trends support
 If you use patch for trends support ([ZBXNEXT-1193](https://support.zabbix.com/browse/ZBXNEXT-1193)), you must enable this feature in `plugin.json` file:
