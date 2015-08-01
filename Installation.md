@@ -58,7 +58,7 @@ Download source code from [last 2.0.x release](https://github.com/alexanderzobni
   * Set Zabbix API url (specify full path to `api_jsonrpc.php`, for example `http://www.zabbix.org/zabbix/api_jsonrpc.php`).
   * **Important!** Change `Access` to `direct`!
 
-![2015-05-18 12-46-03 grafana - zabbix org - mozilla firefox](https://cloud.githubusercontent.com/assets/4932851/7678429/b42a9cda-fd5c-11e4-84a3-07aa765769d3.png)
+![add datasource](https://cloud.githubusercontent.com/assets/4932851/9020840/be0daef8-382c-11e5-98c3-2d32997da580.png)
 
 ### Trends support
 If you use patch for trends support ([ZBXNEXT-1193](https://support.zabbix.com/browse/ZBXNEXT-1193)), you must enable this feature in `plugin.json` file:
