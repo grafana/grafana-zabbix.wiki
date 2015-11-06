@@ -71,6 +71,12 @@ Set Zabbix api url (full path with `api_jsonrpc.php`), set user and password for
 
 ![edit zabbix datasource](https://cloud.githubusercontent.com/assets/4932851/11003517/fe46c746-84c3-11e5-9662-152a71b6f922.png)
 
+![Test Connection](https://cloud.githubusercontent.com/assets/4932851/11003873/301367dc-84c6-11e5-8383-460f1d53c982.png)
+
+This feature can help to find some mistakes like invalid user name or password, wrong api url.
+
+![Test Connection - error](https://cloud.githubusercontent.com/assets/4932851/11003906/5a9cfd7e-84c6-11e5-8f4e-e90cc9396b4a.png)
+
 #### Updating from Grafana 2.0
 If you update plugin and Grafana from 2.0.x versions to 2.1.x you can replace `plugin.json` file by new version from sources. No more needed to edit this file to configure datasource - all settings now at datasource configuration page in Grafana. In 2.5.x you **must** do it because `plugin.json` has breaking changes.
 
