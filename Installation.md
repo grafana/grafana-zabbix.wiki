@@ -72,6 +72,7 @@ Set Zabbix api url (full path with `api_jsonrpc.php`), set user and password for
 ![edit zabbix datasource](https://cloud.githubusercontent.com/assets/4932851/11003517/fe46c746-84c3-11e5-9662-152a71b6f922.png)
 
 #### Updating from Grafana 2.0
+If you update plugin and Grafana from 2.0.x versions to 2.1.x you can replace `plugin.json` file by new version from sources. No more needed to edit this file to configure datasource - all settings now at datasource configuration page in Grafana. In 2.5.x you **must** do it because `plugin.json` has breaking changes.
 
 ### Trends support
 If you use patch for trends support ([ZBXNEXT-1193](https://support.zabbix.com/browse/ZBXNEXT-1193)), you must enable this feature in `plugin.json` file:
