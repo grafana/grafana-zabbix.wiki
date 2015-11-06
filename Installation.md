@@ -60,6 +60,19 @@ Download source code from [last 2.0.x release](https://github.com/alexanderzobni
 
 ![add datasource](https://cloud.githubusercontent.com/assets/4932851/9020840/be0daef8-382c-11e5-98c3-2d32997da580.png)
 
+### Grafana 2.1.x and 2.5.x
+Download [last 2.x.x release](https://github.com/alexanderzobnin/grafana-zabbix/releases/) for relative Grafana version `zabbix` directory into `<your grafana installation>/public/app/plugins/datasource/`.
+
+Open `Data Sources` in side panel, click `Add new` and select Zabbix from `Type` dropdown list.
+
+![add new zabbix datasource](https://cloud.githubusercontent.com/assets/4932851/11003400/4fa47e86-84c3-11e5-8cc2-aabe0b994b44.png)
+
+Set Zabbix api url (full path with `api_jsonrpc.php`), set user and password for access to api and set other options if needed. Then click `Add` - datasource will be added and you can check connection using `Test Connection` button.
+
+![edit zabbix datasource](https://cloud.githubusercontent.com/assets/4932851/11003517/fe46c746-84c3-11e5-9662-152a71b6f922.png)
+
+#### Updating from Grafana 2.0
+
 ### Trends support
 If you use patch for trends support ([ZBXNEXT-1193](https://support.zabbix.com/browse/ZBXNEXT-1193)), you must enable this feature in `plugin.json` file:
 
