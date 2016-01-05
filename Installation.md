@@ -81,14 +81,11 @@ This feature can help to find some mistakes like invalid user name or password, 
 If you update plugin and Grafana from 2.0.x versions to 2.1.x you can replace `plugin.json` file by new version from sources. No more needed to edit this file to configure datasource - all settings now at datasource configuration page in Grafana. In 2.5.x you **must** do it because `plugin.json` has breaking changes.
 
 ### Trends support
-If you use patch for trends support ([ZBXNEXT-1193](https://support.zabbix.com/browse/ZBXNEXT-1193)), you must enable this feature in `plugin.json` file:
+If you use patch for trends support ([ZBXNEXT-1193](https://support.zabbix.com/browse/ZBXNEXT-1193)), you must enable this feature at datasource configuration page:
 
-```
-  "trends": true,
-  "trendsFrom": "7d",
-```
+![edit zabbix datasource](https://cloud.githubusercontent.com/assets/4932851/11003517/fe46c746-84c3-11e5-9662-152a71b6f922.png)
 
-`trendsFrom` option define period when switch to trends from history. You can set the time in Grafana format: `7d` for 7 days or for example `2d` for 2 days. Valid time specificators are:  
+`Use trends from` option define period when switch to trends from history. You can set the time in Grafana format: `7d` for 7 days or for example `2d` for 2 days. Valid time specificators are:  
 `h` - hours  
 `d` - days  
 `M` - months
