@@ -1,6 +1,8 @@
 Welcome to the Grafana-Zabbix wiki!
 ---
 
+## Note! This wiki is out of date. See latest docs for on http://docs.grafana-zabbix.org/
+
 ### Table of contents
 1. [[Overview]]
 5. [[Installation]]
